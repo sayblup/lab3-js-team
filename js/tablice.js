@@ -18,3 +18,13 @@ tablica[tablica.length] = 'nowy7';
 console.log(tablica.length);
 tablica.push('nowy8', 'nowy9', 'nowy10', 'nowy11');
 console.log(tablica.length);
+
+//Etap 2
+
+const nowaDlugosc = tablica.unshift('nowy12', 'nowy13');
+console.log(nowaDlugosc);
+
+wypisz(Tablica: ${tablica.join(', ')} (elementów: ${tablica.length}));
+
+const szukany = 'Sushi';
+wypisz(Czy zawiera "${szukany}": ${tablica.includes(szukany)}, pozycja: ${tablica.indexOf(szukany)});
