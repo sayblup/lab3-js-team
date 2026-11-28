@@ -28,3 +28,13 @@ wypisz(Tablica: ${tablica.join(', ')} (elementów: ${tablica.length}));
 
 const szukany = 'Sushi';
 wypisz(Czy zawiera "${szukany}": ${tablica.includes(szukany)}, pozycja: ${tablica.indexOf(szukany)});
+
+const oceny = [
+    { przedmiot: 'JavaScript', ocena: 5 },
+    { przedmiot: 'Git', ocena: 4 },
+    { przedmiot: 'HTML', ocena: 5 },
+    { przedmiot: 'CSS', ocena: 3 }
+];
+
+wypisz(`${oceny[1].przedmiot}: ${oceny[1].ocena}`);
+oceny.forEach(o => wypisz(`${o.przedmiot} – ocena: ${o.ocena}`));
